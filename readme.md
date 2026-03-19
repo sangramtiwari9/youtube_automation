@@ -163,3 +163,30 @@ SaaS for automated content creation
 Built for scalable faceless YouTube automation 🚀
 
 
+
+##########
+git cmds
+
+ ## Set globally (applies to all repositories)
+git config --global user.name "sangramtiwari9"
+git config --global user.email "sangram.tiwari9@gmail.com"
+
+# Set for current repository only (run inside your repo)
+git config user.name "sangramtiwari9"
+git config user.email "sangram.tiwari9@gmail.com"
+
+# 1. Create a .gitignore file in your project root
+touch .gitignore
+
+# 1. Initialize git in your project folder
+git init
+
+# 2. Stage all files for commit
+git add .
+
+# 3. Commit the files
+git commit -m "Initial commit"
+
+
+
+
